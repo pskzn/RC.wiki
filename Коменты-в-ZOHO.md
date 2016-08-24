@@ -1,7 +1,7 @@
 **Коменты в ZOHO**
 
 * NA WC for C++/Java/iOS/Release manager/etc. roles
-* NA WC Chase status: 1 Phone, 2 Mail, 1 Li, 0 InMail, 0 Skype [0 FB, 1 Twitter, ...]
+* NA WC Chase status: 1 Phone, 2 Mail, 1 Li, 0 InMail, 0 Skype [0 FB, 1 Twitter, ...], ping on 02.08 15:00CET
 * Responded on Phone/Mail/Li/etc., ping on 02.08 15:00CET
 * Awaiting decision to apply, waiting for: Salary, Relocation, Other (Specify), phone/Mail/Li/etc. on 02.08 15:00CET, 
 * Will apply for COMPANY_NAME C++/Java/iOS/Release manager/etc. role, ping on 02.08 15:00CET
