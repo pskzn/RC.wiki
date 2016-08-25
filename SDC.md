@@ -1,20 +1,20 @@
 ### Rate and negotiations
-32-31EUR/hr max usually
-10-20 other contractors competing
-Our interest is to place you at a higher rate
-Tell candidatea that this rate will not change
-Rates in EUR and per hour
-In expceptional cases we can offer rate in PLN
+* 32-31EUR/hr max usually
+* 10-20 other contractors competing
+* Our interest is to place you at a higher rate
+* Tell candidatea that this rate will not change
+* Rates in EUR and per hour
+* In expceptional cases we can offer rate in PLN
 
 ### Hiring
-KMP, ProData candidates shouldn't work on SDC and we should highlight that fact
-Huge chances of placing girls
-Candidate should be interested in long-term cooperation
-Ask about upcoming vacation in 1yr
+* KMP, ProData candidates shouldn't work on SDC and we should highlight that fact
+* Huge chances of placing girls
+* Candidate should be interested in long-term cooperation
+* Ask about upcoming vacation in 1yr
 
 ### CV prep
 Word
-Candidate will probably see his own CVs
+* Candidate will probably see his own CVs
 
 ### Prepare candidates
 * Interview will not be that much technical, more personal-business (projects, rates) 
