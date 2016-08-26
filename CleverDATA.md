@@ -1,3 +1,5 @@
+https://docs.google.com/spreadsheets/d/1PX3lcSEhhsGXWsU9ADk7RHpX7oYtE_OfDGkNe41uhec/edit?ts=57bfd344#gid=0
+
 ## Подготовка к интервью
 * Cuncurrency
 * Структуры данных и алгоритмы (есть
